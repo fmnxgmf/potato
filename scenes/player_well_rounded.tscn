@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://tip1jn6d6x6b"]
+
+[ext_resource type="PackedScene" uid="uid://csd6chvq56woi" path="res://scenes/unit.tscn" id="1_lhenu"]
+
+[node name="PlayerWellRounded" unique_id=702834227 instance=ExtResource("1_lhenu")]
